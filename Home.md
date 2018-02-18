@@ -24,11 +24,12 @@ _**Individual stats:**_
 
 Social influence:
 
-[Political power](https://github.com/GeraltofRivi8/Dawn_game/wiki/Political power)
+[Political power](https://github.com/GeraltofRivi8/Dawn_game/wiki/Politicalpower)
 
 [Crime](https://github.com/GeraltofRivi8/Dawn_game/wiki/Crime)
 
-[Capital power](https://github.com/GeraltofRivi8/Dawn_game/wiki/Capital power)
+[Capital power](https://github.com/GeraltofRivi8/Dawn_game/wiki/Capitalpower)
+
 
 
 
