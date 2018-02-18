@@ -14,3 +14,25 @@ _**In-game camera:**_
 
 Top-down
 
+_**Input:**_
+
+W,A,S,D for moving
+
+Mouse for interaction
+
+_**Individual stats:**_
+
+Social influence:
+
+[Political power](https://github.com/GeraltofRivi8/Dawn_game/wiki/Political power)
+
+[Crime](https://github.com/GeraltofRivi8/Dawn_game/wiki/Crime)
+
+[Capital power](https://github.com/GeraltofRivi8/Dawn_game/wiki/Capital power)
+
+
+
+
+
+
+
