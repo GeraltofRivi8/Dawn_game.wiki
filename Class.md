@@ -14,6 +14,13 @@ _**Types of classes:**_
 
 [Rebel/Bandit](https://github.com/GeraltofRivi8/Dawn_game/wiki/Rebel/Bandit)
 
+_**Note:**_
+
+Players can have more than one class at the same time.(Only with the exception of being a criminal such as bandit)
+
+
+
+
 
 
 
