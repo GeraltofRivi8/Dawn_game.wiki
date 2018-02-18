@@ -1,4 +1,4 @@
 Welcome to the Dawn_game wiki!
-Weapon
+[Weapon]
 
 Armor
