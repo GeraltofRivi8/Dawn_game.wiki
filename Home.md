@@ -1,5 +1,5 @@
 Welcome to the Dawn_game wiki!
 
-[Weapon]
+([Weapon](github.com/wiki/Weapon))
 
 Armor
