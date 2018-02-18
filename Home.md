@@ -1,5 +1,9 @@
 Welcome to the Dawn_game wiki!
 
-([Weapon](https://github.com/GeraltofRivi8/Dawn_game/wiki/Weapon))
+Pitch line: 
+Life-simulation RPG set in an era which cyber-technology clashes with the industrial revolution.
 
-Armor
+Core gameplay elements:
+([Class](https://github.com/GeraltofRivi8/Dawn_game/wiki/Class))
+([Action](https://github.com/GeraltofRivi8/Dawn_game/wiki/Action))
+
