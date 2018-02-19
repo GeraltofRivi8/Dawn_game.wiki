@@ -1,6 +1,6 @@
 _**Definition:**_
 
-One or more professions occupated by player and NPCs.
+One or more professions occupated by players and NPCs.
 
 _**Types of classes:**_
 
