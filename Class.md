@@ -6,9 +6,11 @@ _**Types of classes:**_
 
 [Soldier](https://github.com/GeraltofRivi8/Dawn_game/wiki/Soldier)
 
-[General](https://github.com/GeraltofRivi8/Dawn_game/wiki/General)
+[General(EG)](https://github.com/GeraltofRivi8/Dawn_game/wiki/General)
 
 [Politician](https://github.com/GeraltofRivi8/Dawn_game/wiki/Politician)
+
+[Mayor(EG)](https://github.com/GeraltofRivi8/Dawn_game/wiki/Mayor)
 
 [Capitalist](https://github.com/GeraltofRivi8/Dawn_game/wiki/Capitalist)
 
