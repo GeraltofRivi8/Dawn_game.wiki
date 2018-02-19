@@ -1,6 +1,6 @@
 _**Definition:**_
 
-**Soldier** is a subclass which primarily involves gun-fighting mechanic and mini-wargames.
+**Soldier** is a subclass which primarily involves **[Weapon](https://github.com/GeraltofRivi8/Dawn_game/wiki/Weapon)** and **[War](https://github.com/GeraltofRivi8/Dawn_game/wiki/War)**.
 
 _**Prerequisites:**_
 
