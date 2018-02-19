@@ -16,9 +16,9 @@ Top-down
 
 _**Input:**_
 
-W,A,S,D for moving
+W,A,S,D for moving.
 
-Mouse for interaction
+Mouse for interaction.
 
 _**Individual stats:**_
 
