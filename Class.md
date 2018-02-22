@@ -20,8 +20,9 @@ _**Types of classes:**_
 
 _**Note:**_
 
-Players can have more than one class at the same time.(Only with the exception of being a criminal such as bandit)
+1. Players can have more than one class at the same time.(Only with the exception of being a criminal such as bandit)
 
+2. "(EG)" means "End-game"
 
 
 
