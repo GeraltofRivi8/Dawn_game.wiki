@@ -12,6 +12,8 @@ _**Types of classes:**_
 
 [Mayor(EG)](https://github.com/GeraltofRivi8/Dawn_game/wiki/Mayor)
 
+[Businessman](https://github.com/GeraltofRivi8/Dawn_game/wiki/Businessman)
+
 [Capitalist](https://github.com/GeraltofRivi8/Dawn_game/wiki/Capitalist)
 
 [Rebel/Bandit](https://github.com/GeraltofRivi8/Dawn_game/wiki/Rebel/Bandit)
