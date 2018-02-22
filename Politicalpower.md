@@ -4,11 +4,21 @@ _**Definition:**_
 
 _**Types of application:**_
 
-[Conversation](https://github.com/GeraltofRivi8/Dawn_game/wiki/Conversation)
+1. [Conversation](https://github.com/GeraltofRivi8/Dawn_game/wiki/Conversation)
 
-[Goverment promotion](https://github.com/GeraltofRivi8/Dawn_game/wiki/Govermentpromotion)
+2. [Goverment promotion](https://github.com/GeraltofRivi8/Dawn_game/wiki/Govermentpromotion)
 
-[Social class](https://github.com/GeraltofRivi8/Dawn_game/wiki/Socialclass)
+3. [Social class](https://github.com/GeraltofRivi8/Dawn_game/wiki/Socialclass)
+
+_**Ways of gaining Political power:**_
+
+1. [Personal Development](https://github.com/GeraltofRivi8/Dawn_game/wiki/PersonalDevelopment) at the government. 
+
+2. [Power of force](https://github.com/GeraltofRivi8/Dawn_game/wiki/Powerofforce)
+
+
+
+
 
 
 
