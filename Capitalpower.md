@@ -1,6 +1,6 @@
 _**Definition:**_
 
-**Capital power** is a Personal status of Players and NPCs. It determines the relationship between players and everything that relates to Money and Capital. 
+**Capital power** is a Personal status of Players and NPCs. It determines the relationship between players and everything that relates to Money and Business. 
 
 _**Types of application:**_
 
