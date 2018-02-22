@@ -8,6 +8,8 @@ _**Types of application:**_
 
 [Goverment promotion](https://github.com/GeraltofRivi8/Dawn_game/wiki/Govermentpromotion)
 
+[Social class](https://github.com/GeraltofRivi8/Dawn_game/wiki/Socialclass)
+
 
 
 
