@@ -14,7 +14,7 @@ _**Ways of gaining Political power:**_
 
 1. [Personal Development](https://github.com/GeraltofRivi8/Dawn_game/wiki/PersonalDevelopment) at the government. 
 
-2. [Power of force](https://github.com/GeraltofRivi8/Dawn_game/wiki/Powerofforce)
+2. [Power of military force](https://github.com/GeraltofRivi8/Dawn_game/wiki/Powerofforce)
 
 
 
