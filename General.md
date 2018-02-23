@@ -10,11 +10,7 @@ Being the **Colonel**
 
 No **Enemy** in the **Congress**
 
-_**Gameplay loop:**_
-
-Accept the promotion
-
---Player have to travel to the capital
+_**Core gameplay:**_
 
 Learn the new [**Strategic Map**](https://github.com/GeraltofRivi8/Dawn_game/wiki/StrategicMap)
 
