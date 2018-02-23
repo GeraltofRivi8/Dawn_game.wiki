@@ -30,7 +30,8 @@ Social influence:
 
 [Capital power](https://github.com/GeraltofRivi8/Dawn_game/wiki/Capitalpower)
 
-[Design memo](https://github.com/GeraltofRivi8/Dawn_game/wiki/Design-memo)
+
+#### [Design memo](https://github.com/GeraltofRivi8/Dawn_game/wiki/Design-memo)
 
 
 
