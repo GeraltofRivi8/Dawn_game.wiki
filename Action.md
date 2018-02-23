@@ -4,6 +4,15 @@ _**definition:**_
 
 Types of Actions:
 
-1. Violence
+1. Direct actions:
 
-2. 
+--Attack
+
+2. Indirect actions:
+
+--1. [Physical](https://github.com/GeraltofRivi8/Dawn_game/wiki/Physical)
+
+--2. [Verbal](https://github.com/GeraltofRivi8/Dawn_game/wiki/Verbal)
+
+--3. [Crime](https://github.com/GeraltofRivi8/Dawn_game/wiki/Crime)
+
