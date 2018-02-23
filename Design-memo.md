@@ -1,4 +1,4 @@
-Much like games like **Farcry** and **Zelda:Breath of the Wild**, which all the environmental elements in the game are inter-related. 
+1. Much like games like **Farcry** and **Zelda:Breath of the Wild**, which all the environmental elements in the game are inter-related. 
 
 This should also be our goal of the game but in a higher conceptual level.
 
