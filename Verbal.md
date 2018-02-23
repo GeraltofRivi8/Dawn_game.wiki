@@ -10,6 +10,9 @@ Types of verbal actions:
 
 3.Trade
 
+4.Ask
+
+
 
 
 
