@@ -22,7 +22,7 @@ Learn the new [**Strategic Map**](https://github.com/GeraltofRivi8/Dawn_game/wik
 
 Conversate with the **King** and the **Congress** on a regular basis
 
---Based on the state of the world, players will be given tasks to improve the military power of the nation.
+--Based on the state of the world, players will be given tasks to improve the military power of the City.
 
 
 
