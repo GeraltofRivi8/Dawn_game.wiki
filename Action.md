@@ -14,5 +14,5 @@ Types of Actions:
 
 --2. [Verbal](https://github.com/GeraltofRivi8/Dawn_game/wiki/Verbal)
 
---3. [Crime](https://github.com/GeraltofRivi8/Dawn_game/wiki/Crime)
+--3. [Criminal](https://github.com/GeraltofRivi8/Dawn_game/wiki/Criminal)
 
