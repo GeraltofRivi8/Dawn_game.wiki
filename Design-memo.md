@@ -8,7 +8,7 @@ Like **Lego**, all the pieces are there, players can destroy or reorganize them 
 
 ^^^^
 
-{{One of the main goals of this game is to let players can truly affect how the world works. 
+{{One of the main goals of this game is to let players truly affect how the world works. 
 
 Many so-called "sandbox" games which aim to give much freedom to the players but failed to do so. Because the interactions between the players and the world are minimal. 
 
