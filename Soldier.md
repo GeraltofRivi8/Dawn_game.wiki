@@ -8,13 +8,7 @@ Not being a criminal
 
 Enough **Strength** & **Focus**
 
-_**Gameplay loop:**_
-
-Report to your commander
-
---Player can find him/her in the city.
-
---Player will have a conversation with the commander about the details of the soldiering.
+_**Core gameplay:**_
 
 Travel with the army
 
