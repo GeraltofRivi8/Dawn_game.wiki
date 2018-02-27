@@ -8,7 +8,9 @@ _**Core gameplay elements:**_
 
 [Class](https://github.com/GeraltofRivi8/Dawn_game/wiki/Class)
 
-[Action](https://github.com/GeraltofRivi8/Dawn_game/wiki/Action)
+[Environmental Action](https://github.com/GeraltofRivi8/Dawn_game/wiki/Home/Environmental-Action)
+
+[Humanoid Action](https://github.com/GeraltofRivi8/Dawn_game/wiki/Humanoid-Action)
 
 _**In-game camera:**_
 
