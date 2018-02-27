@@ -2,9 +2,7 @@
 
 This should also be our goal of the game. AKA **SYSTEMIC DESIGN**
 
-Say players can starve out the whole city by sabotaging the food supply. Here, "food", "people", "supply line" and all the other **Gameplay elements** are related in an organic way.
-
-Like **Lego**, all the pieces are there, players can destroy or reorganize them the way they want.}}
+Say players can starve out the whole city by sabotaging the food supply. Here, "food", "people", "supply line" and all the other **Gameplay elements** are related in an organic way.}}
 
 ^^^^
 
