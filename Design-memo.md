@@ -14,3 +14,8 @@ Many so-called "sandbox" games which aim to give much freedom to the players but
 
 Take GTA for example, players can kill as many cops as they want but are not able to reduce the number of policemen, which **SHOULD** be a result of the mass killing of the players.}}
 
+^^^^
+
+{{Keep in mind, the term "class" is not a defined category within the game.}}
+
+
