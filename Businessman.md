@@ -4,7 +4,8 @@ _**Definition:**_
 
 _**Prerequisites:**_
 
-Enough **capital power**
+Enough money to invest
+
 
 
 
