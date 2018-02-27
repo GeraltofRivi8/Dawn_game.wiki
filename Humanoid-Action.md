@@ -1,6 +1,6 @@
 _**definition:**_
 
-**Action** is a term for all the interactions between players and NPCs. 
+**Humanoid Action** is a term for all the interactions between players and NPCs. 
 
 Types of Actions:
 
