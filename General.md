@@ -4,11 +4,11 @@ _**Definition:**_
 
 _**Prerequisites:**_
 
-Enough **Political Power**
+1. Enough **Political Power**
 
-Being the **Colonel**
+2. Being the **Colonel**
 
-No **Enemy** in the **Congress**
+3. No **Enemy** in the **Congress**
 
 _**Core gameplay:**_
 
