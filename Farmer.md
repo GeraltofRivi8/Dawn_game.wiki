@@ -8,11 +8,13 @@ Own land
 
 _**Core gameplay:**_
 
-Grow crops
+Grow crops ([Environmental Action](https://github.com/GeraltofRivi8/Dawn_game/wiki/Home/Environmental-Action))
 
-Farm resources
+Farm resources ([Environmental Action](https://github.com/GeraltofRivi8/Dawn_game/wiki/Home/Environmental-Action))
 
 Profit from trading
+
+
 
 
 
