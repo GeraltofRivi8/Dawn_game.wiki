@@ -4,10 +4,10 @@ _**Definition:**_
 
 Types of Actions:
 
-1. [Put](https://github.com/GeraltofRivi8/Dawn_game/wiki/EnvironmentalAction/Put)
+1. [Put](https://github.com/GeraltofRivi8/Dawn_game/wiki/Put)
 
-2. [Grab](https://github.com/GeraltofRivi8/Dawn_game/wiki/EnvironmentalAction/Grab)
+2. [Grab](https://github.com/GeraltofRivi8/Dawn_game/wiki/Grab)
 
-3. [Farm](https://github.com/GeraltofRivi8/Dawn_game/wiki/EnvironmentalAction/Farm)
+3. [Farm](https://github.com/GeraltofRivi8/Dawn_game/wiki/Farm)
 
 
