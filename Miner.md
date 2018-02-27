@@ -8,9 +8,9 @@ Own mining license
 
 _**Core gameplay:**_
 
-Farm resources ([Environmental Action](https://github.com/GeraltofRivi8/Dawn_game/wiki/Home/Environmental-Action))
+1. Farm resources ([Environmental Action](https://github.com/GeraltofRivi8/Dawn_game/wiki/Home/Environmental-Action))
 
-Profit from trading
+2. Profit from trading
 
 
 
