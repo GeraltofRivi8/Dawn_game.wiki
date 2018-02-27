@@ -8,7 +8,7 @@ _**Core gameplay elements:**_
 
 [Class](https://github.com/GeraltofRivi8/Dawn_game/wiki/Class)
 
-[Environmental Action](https://github.com/GeraltofRivi8/Dawn_game/wiki/Home/EnvironmentalAction)
+[Environmental Action](https://github.com/GeraltofRivi8/Dawn_game/wiki/Home/Environmental-Action)
 
 [Humanoid Action](https://github.com/GeraltofRivi8/Dawn_game/wiki/Humanoid-Action)
 
