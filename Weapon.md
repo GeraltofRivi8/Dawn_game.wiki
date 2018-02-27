@@ -8,11 +8,11 @@ _**Types of weapons:**_
 
 _**Ways of acquiring:**_
 
-Firearm shop
+1. Firearm shop
 
-Steal/Rob
+2. Steal/Rob
 
-Soldiering
+3. Soldiering
 
 
 
