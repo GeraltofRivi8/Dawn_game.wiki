@@ -4,19 +4,19 @@ _**Definition:**_
 
 _**Prerequisites:**_
 
-Enough **Political Power**
+1. Enough **Political Power**
 
-Being the **Senator**
+2. Being the **Senator**
 
-No **Enemy** in the **Congress**
+3. No **Enemy** in the **Congress**
 
 _**Core gameplay:**_
 
-Learn the new [**City map**](https://github.com/GeraltofRivi8/Dawn_game/wiki/StrategicMap)
+1. Learn the new [**City map**](https://github.com/GeraltofRivi8/Dawn_game/wiki/StrategicMap)
 
 --Only available when player becomes the Mayor
 
-Conversate with the **King** and the **Congress** on a regular basis
+2. Conversate with the **King** and the **Congress** on a regular basis
 
 --
 
