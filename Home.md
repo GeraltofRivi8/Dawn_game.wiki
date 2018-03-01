@@ -32,7 +32,11 @@ Social influence:
 
 [Capital power](https://github.com/GeraltofRivi8/Dawn_game/wiki/Capitalpower)
 
-World design:
+_**World design:**_
+
+[First city](https://github.com/GeraltofRivi8/Dawn_game/wiki/First-city)
+
+[Wilderness](https://github.com/GeraltofRivi8/Dawn_game/wiki/Wilderness)
 
 
 ## ## [NOTE](https://github.com/GeraltofRivi8/Dawn_game/wiki/NOTE)
