@@ -32,6 +32,9 @@ Social influence:
 
 [Capital power](https://github.com/GeraltofRivi8/Dawn_game/wiki/Capitalpower)
 
+World design:
+
+
 ## ## [NOTE](https://github.com/GeraltofRivi8/Dawn_game/wiki/NOTE)
 
 
