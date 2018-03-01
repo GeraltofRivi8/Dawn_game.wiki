@@ -38,6 +38,10 @@ _**World design:**_
 
 [Wilderness](https://github.com/GeraltofRivi8/Dawn_game/wiki/Wilderness)
 
+[House](https://github.com/GeraltofRivi8/Dawn_game/wiki/House)
+
+[Public building](https://github.com/GeraltofRivi8/Dawn_game/wiki/Public-building)
+
 
 ## ## [NOTE](https://github.com/GeraltofRivi8/Dawn_game/wiki/NOTE)
 
