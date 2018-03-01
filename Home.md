@@ -42,6 +42,13 @@ _**World design:**_
 
 [Public building](https://github.com/GeraltofRivi8/Dawn_game/wiki/Public-building)
 
+_**Resource:**_
+
+[Natural resource](https://github.com/GeraltofRivi8/Dawn_game/wiki/Natural-resource)
+
+[Industrial product](https://github.com/GeraltofRivi8/Dawn_game/wiki/Industrial-product)
+
+
 
 ## ## [NOTE](https://github.com/GeraltofRivi8/Dawn_game/wiki/NOTE)
 
