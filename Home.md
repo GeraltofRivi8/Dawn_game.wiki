@@ -34,7 +34,7 @@ Social influence:
 
 _**World design:**_
 
-[First city](https://github.com/GeraltofRivi8/Dawn_game/wiki/First-city)
+[City/Town](https://github.com/GeraltofRivi8/Dawn_game/wiki/City-Town)
 
 [Wilderness](https://github.com/GeraltofRivi8/Dawn_game/wiki/Wilderness)
 
