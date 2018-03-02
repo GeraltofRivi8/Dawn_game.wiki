@@ -10,7 +10,7 @@ _**Types of mineral:**_
 
 3. [Gold](https://github.com/GeraltofRivi8/Dawn_game/wiki/Gold)
 
-Ways of acquiring:
+_**Ways of acquiring:**_
 
 1. Mining
 
