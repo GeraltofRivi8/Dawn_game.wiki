@@ -4,9 +4,9 @@ _**Definition:**_
 
 _**Prerequisites:**_
 
-Not being a criminal
+1. Not being a criminal
 
-Enough **Strength** & **Focus**
+2. Enough **Strength** & **Focus**
 
 _**Core gameplay:**_
 
