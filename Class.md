@@ -28,6 +28,8 @@ _**Note:**_
 
 2. "(EG)" means "End-game"
 
+3. **Keep in mind, the term "class" is not a defined category within the game.**
+
 
 
 
