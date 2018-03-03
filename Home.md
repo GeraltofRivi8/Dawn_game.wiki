@@ -6,11 +6,11 @@ Social-simulation RPG set in an era which cyber-technology clashes with the indu
 
 _**Core gameplay elements:**_
 
-[Class](https://github.com/GeraltofRivi8/Dawn_game/wiki/Class)
+1. [Class](https://github.com/GeraltofRivi8/Dawn_game/wiki/Class)
 
-[Environmental Action](https://github.com/GeraltofRivi8/Dawn_game/wiki/EnvironmentalAction)
+2. [Environmental Action](https://github.com/GeraltofRivi8/Dawn_game/wiki/EnvironmentalAction)
 
-[Humanoid Action](https://github.com/GeraltofRivi8/Dawn_game/wiki/Humanoid-Action)
+3. [Humanoid Action](https://github.com/GeraltofRivi8/Dawn_game/wiki/Humanoid-Action)
 
 _**In-game camera:**_
 
@@ -18,35 +18,35 @@ Top-down
 
 _**Input:**_
 
-W,A,S,D for moving.
+1. W,A,S,D for moving.
 
-Mouse for interaction.
+2. Mouse for interaction.
 
 _**Individual stats:**_
 
 Social influence:
 
-[Political power](https://github.com/GeraltofRivi8/Dawn_game/wiki/Politicalpower)
+1. [Political power](https://github.com/GeraltofRivi8/Dawn_game/wiki/Politicalpower)
 
-[Crime](https://github.com/GeraltofRivi8/Dawn_game/wiki/Crime)
+2. [Crime](https://github.com/GeraltofRivi8/Dawn_game/wiki/Crime)
 
-[Capital power](https://github.com/GeraltofRivi8/Dawn_game/wiki/Capitalpower)
+3. [Capital power](https://github.com/GeraltofRivi8/Dawn_game/wiki/Capitalpower)
 
 _**World design:**_
 
-[City/Town](https://github.com/GeraltofRivi8/Dawn_game/wiki/City-Town)
+1. [City/Town](https://github.com/GeraltofRivi8/Dawn_game/wiki/City-Town)
 
-[Wilderness](https://github.com/GeraltofRivi8/Dawn_game/wiki/Wilderness)
+2. [Wilderness](https://github.com/GeraltofRivi8/Dawn_game/wiki/Wilderness)
 
-[House](https://github.com/GeraltofRivi8/Dawn_game/wiki/House)
+3. [House](https://github.com/GeraltofRivi8/Dawn_game/wiki/House)
 
-[Public building](https://github.com/GeraltofRivi8/Dawn_game/wiki/Public-building)
+4. [Public building](https://github.com/GeraltofRivi8/Dawn_game/wiki/Public-building)
 
 _**Resource:**_
 
-[Natural resource](https://github.com/GeraltofRivi8/Dawn_game/wiki/Natural-resource)
+1. [Natural resource](https://github.com/GeraltofRivi8/Dawn_game/wiki/Natural-resource)
 
-[Industrial product](https://github.com/GeraltofRivi8/Dawn_game/wiki/Industrial-product)
+2. [Industrial product](https://github.com/GeraltofRivi8/Dawn_game/wiki/Industrial-product)
 
 
 
