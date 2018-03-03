@@ -6,7 +6,7 @@ _**Types of application:**_
 
 1. Construction material
 
-2. Environmental puzzle
+2. Environmental usage
 
 _**Ways of acquiring:**_
 
