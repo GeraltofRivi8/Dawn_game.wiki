@@ -4,4 +4,9 @@ _**Definition:**_
 
 _**Types of criminal action:**_
 
-WIP
+1. [Personal-Criminal](https://github.com/GeraltofRivi8/Dawn_game/wiki/Personal-Criminal)
+
+2. [Group](https://github.com/GeraltofRivi8/Dawn_game/wiki/Group-Criminal)
+
+3. [Rebellion](https://github.com/GeraltofRivi8/Dawn_game/wiki/Rebellion)
+
