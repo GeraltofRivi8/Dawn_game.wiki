@@ -6,7 +6,7 @@ _**Types of criminal action:**_
 
 1. [Personal-Criminal](https://github.com/GeraltofRivi8/Dawn_game/wiki/Personal-Criminal)
 
-2. [Group](https://github.com/GeraltofRivi8/Dawn_game/wiki/Group-Criminal)
+2. [Group-Criminal](https://github.com/GeraltofRivi8/Dawn_game/wiki/Group-Criminal)
 
-3. [Rebellion](https://github.com/GeraltofRivi8/Dawn_game/wiki/Rebellion)
+3. [Rebellion-Criminal](https://github.com/GeraltofRivi8/Dawn_game/wiki/Rebellion)
 
