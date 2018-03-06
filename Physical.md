@@ -16,6 +16,8 @@ Types of physical actions:
 
 6. Stay
 
+7. Attack
+
 
 
 
