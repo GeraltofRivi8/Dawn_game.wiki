@@ -6,7 +6,17 @@ _**Prerequisites:**_
 
 Enough money to invest
 
-WIP
+_**Special applications:**_
+
+1. Sea trading
+
+2. High capital trading
+
+3. Trading guild 
+
+
+
+
 
 
 
