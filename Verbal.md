@@ -10,7 +10,9 @@ Types of verbal actions:
 
 3. Trade
 
-4. Ask
+4. Request
+
+5. Ask
 
 
 
