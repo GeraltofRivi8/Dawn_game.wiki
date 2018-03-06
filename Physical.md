@@ -4,13 +4,18 @@ _**Definition:**_
 
 Types of physical actions:
 
-1.Knock out
+1. Knock out
 
-2.Kiss
+2. Kiss
 
-3.Sex
+3. Sex
 
-4.Give item
+4. Give item
+
+5. Follow
+
+6. Stay
+
 
 
 
