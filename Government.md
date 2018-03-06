@@ -1,3 +1,0 @@
-_**Definition:**_
-
-Government 
