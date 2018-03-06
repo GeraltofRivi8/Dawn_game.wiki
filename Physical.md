@@ -4,8 +4,6 @@ _**Definition:**_
 
 Types of physical actions:
 
-1. [Knock out](https://github.com/GeraltofRivi8/Dawn_game/wiki/Knock-out)
-
 2. [Kiss](https://github.com/GeraltofRivi8/Dawn_game/wiki/Kiss)
 
 3. [Sex](https://github.com/GeraltofRivi8/Dawn_game/wiki/Sex)
