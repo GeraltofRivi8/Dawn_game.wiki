@@ -4,13 +4,13 @@ _**Definition:**_
 
 Types of verbal actions:
 
-1.Compliment
+1. Compliment
 
-2.Threat
+2. Threat
 
-3.Trade
+3. Trade
 
-4.Ask
+4. Ask
 
 
 
