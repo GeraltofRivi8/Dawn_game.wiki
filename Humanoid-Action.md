@@ -10,5 +10,7 @@ Types of Actions:
 
 _**Special application:**_
 
-Players can make NPCs to do all the actions to other NPCs.(Players with greater Political/Criminal/Capital power)
+1. Players can use some of the listed actions towards a group of NPCs. (See: [Group action](https://github.com/GeraltofRivi8/Dawn_game/wiki/Group-Action))
+
+2. Players can make NPCs to do all the actions to other NPCs.(Players with greater Political/Criminal/Capital power)
 
