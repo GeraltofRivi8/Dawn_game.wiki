@@ -12,13 +12,6 @@ _**Prerequisites:**_
 
 _**Core gameplay:**_
 
-1. Learn the new [**City map**](https://github.com/GeraltofRivi8/Dawn_game/wiki/StrategicMap)
-
---Only available when player becomes the Mayor
-
-2. Conversate with the **King** and the **Congress** on a regular basis
-
---
 
 
 
