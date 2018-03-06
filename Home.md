@@ -6,7 +6,7 @@ Social-simulation RPG set in an era which cyber-technology clashes with the indu
 
 _**Core gameplay elements:**_
 
-1. [Class](https://github.com/GeraltofRivi8/Dawn_game/wiki/Class)
+1. [Trait](https://github.com/GeraltofRivi8/Dawn_game/wiki/Trait)
 
 2. [Environmental Action](https://github.com/GeraltofRivi8/Dawn_game/wiki/EnvironmentalAction)
 
