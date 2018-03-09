@@ -14,6 +14,10 @@ _**Types of trait:**_
 
 5. [Lawful](https://github.com/GeraltofRivi8/Dawn_game/wiki/Lawful)
 
+6. [Lust](https://github.com/GeraltofRivi8/Dawn_game/wiki/Lust)
+
+7. [Belief](https://github.com/GeraltofRivi8/Dawn_game/wiki/Belief)
+
 
 _**Note:**_
 
