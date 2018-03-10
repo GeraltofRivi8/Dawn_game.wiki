@@ -4,7 +4,7 @@ _**Definition:**_
 
 _**Characteristic:**_
 
-1. Can change over time
+1. Can be changed with event and time.
 
 _**Examples:**_
 
