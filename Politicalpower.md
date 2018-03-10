@@ -6,7 +6,7 @@ _**Types of application:**_
 
 1. [Conversation](https://github.com/GeraltofRivi8/Dawn_game/wiki/Conversation)
 
-2. [Goverment promotion](https://github.com/GeraltofRivi8/Dawn_game/wiki/Govermentpromotion)
+2. [Goverment](https://github.com/GeraltofRivi8/Dawn_game/wiki/Govermentpromotion)
 
 3. [Social class](https://github.com/GeraltofRivi8/Dawn_game/wiki/Socialclass)
 
