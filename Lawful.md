@@ -8,8 +8,6 @@ _**Characteristic:**_
 
 _**Examples:**_
 
-A thief --> Lawful: -20
-
-A guard --> Lawful: 50
+WIP
 
 
