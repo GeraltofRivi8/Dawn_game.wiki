@@ -19,6 +19,8 @@ _**Types of trait:**_
 7. [Belief](https://github.com/GeraltofRivi8/Dawn_game/wiki/Belief)
 
 
+
+
 _**Note:**_
 
 
