@@ -12,3 +12,5 @@ Types of public building:
 
 4. [Illegal building](https://github.com/GeraltofRivi8/Dawn_game/wiki/Illegal-building)
 
+5. [School](https://github.com/GeraltofRivi8/Dawn_game/wiki/School)
+
