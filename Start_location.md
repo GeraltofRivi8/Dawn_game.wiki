@@ -2,14 +2,13 @@
 
 20 thugs
 
-lawful < 0
+lawful < 0,max = -1
 
 20 policemen
 
-lawful = 1
+lawful = 1, max = 1
 
 60 civilians
 
-lawful > 0
-
+lawful > 0, max = 1
 
