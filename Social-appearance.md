@@ -1,14 +1,24 @@
 _**Definition:**_
 
-1. ID: (Name, Sex, Age)
+1. ID: (Name, Sex, Age, Nationality)
 
--- Example:(Richard Nixon, Male, 35)
+-- **Name** consists of a first name and a last name.
+
+-- **Sex** consists of three types, Male, Female, Transgender
+
+-- **Age** ranges from 10 to 99
+
+-- Example:(Richard Nixon, Male, 35, China)
 
 2. Hair
 
+-- **Hair** consists of Black, Blonde, Brown, Red. 
+
 -- Example:(Brown hair)
 
-3. Eye
+3. Eye color
+
+-- Eye color consists of Amber, Blue, Gray, Green. 
 
 -- Example:(Dark eyes)
 
