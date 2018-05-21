@@ -30,4 +30,8 @@ _**Definition:**_
 
 -- Example:(60kg/120lb)
 
+_**Application:**_
 
+1. Can be examined when meeting in person.
+
+2. Can be examined at the police terminal
