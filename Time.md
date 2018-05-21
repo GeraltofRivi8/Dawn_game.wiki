@@ -12,5 +12,7 @@ Social actions mostly count for medium
 
 Environmental actions mostly count for long.
 
---Sleep, travel, sex, 
+--Sleep, travel, sex,
+
+
 
