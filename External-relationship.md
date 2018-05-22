@@ -4,9 +4,15 @@ External relationship is the progression of the relationship between characters 
 
 _**Core elements:**_
 
-1. [Familiarity](https://github.com/GeraltofRivi8/Dawn_game/wiki/Familiarity)
+1. Familiarity
 
-2. [Fondness](https://github.com/GeraltofRivi8/Dawn_game/wiki/Fondness)
+  * The higher familiarity, the easier to get information.
 
-3. [Sexual attraction](https://github.com/GeraltofRivi8/Dawn_game/wiki/Sexual-attraction)
+2. Fondness
+
+  * The higher fondness, the easier to get opinion.
+
+3. Sexual attraction
+
+  * The higher sexual attraction, the easier to improve familiarity and fondness.
 
