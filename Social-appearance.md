@@ -24,9 +24,13 @@ _**Definition:**_
 
 4. Height
 
+  * Range from 140cm to 200cm
+
 -- Example:(1.85cm/6.1ft)
 
 5. Weight
+
+  * Range from 30kg to 200kg
 
 -- Example:(60kg/120lb)
 
