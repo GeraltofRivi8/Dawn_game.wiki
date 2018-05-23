@@ -12,5 +12,14 @@ lawful = 1, max = 1
 
 lawful > 0, max = 1
 
+Steampunk style weapon shop
+
+Internet company
+
+Futuristic restaurant
+
+Steampunk/Cyberpunk style house
+
+
 
 
