@@ -2,7 +2,7 @@ Welcome to the Dawn_game wiki!
 
 _**Pitch line:**_
  
-Society-simulation RPG set in an era which cyber-technology clashes with the industrial revolution.
+Society-simulation RPG set in a time which cyber-technology clashes with the industrial revolution.
 
 _**Core gameplay elements:**_
 
